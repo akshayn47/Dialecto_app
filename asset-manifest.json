@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Dialecto_app/static/css/main.2dafa452.css",
+    "main.js": "/Dialecto_app/static/js/main.44c83d74.js",
+    "index.html": "/Dialecto_app/index.html",
+    "main.2dafa452.css.map": "/Dialecto_app/static/css/main.2dafa452.css.map",
+    "main.44c83d74.js.map": "/Dialecto_app/static/js/main.44c83d74.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2dafa452.css",
+    "static/js/main.44c83d74.js"
+  ]
+}
